@@ -24,6 +24,6 @@ func main() {
 		}
 
 		wg.Wait()
-		fmt.Println("Значення counter після 1000 ітерацій:", counter)
+		fmt.Println("Значення counter після 1000 ітераційййй:", counter)
 	}
 }
