@@ -125,4 +125,6 @@ func main()
 	fmt.Println("sync.RWMutex:")
 	fmt.Println(t2)
 	fmt.Printf(">> RWMutex швидший у %.2f разів\n", float64(t1)/float64(t2))
+	fmt.Println("Додано нову функцію у новій гілці")
+
 }
